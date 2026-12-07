@@ -1,0 +1,554 @@
+
+@use 'base/reset';
+@use 'base/typography';
+
+@use 'layout/resume';
+@use 'layout/header';
+@use 'layout/sidebar';
+@use 'layout/main-content';
+
+@use 'components/section-title';
+@use 'components/skills';
+@use 'components/contacts';
+@use 'components/interests';
+
+// Адаптивність
+@use 'abstracts/mixins' as *;
+
+@include respond-to(767px) {
+    .cv-page {
+        margin: 0 auto;
+    }
+
+    .profile-header {
+        flex-direction: column;
+    }
+
+    .profile-photo {
+        min-height: 250px;
+
+        img {
+            min-height: 250px;
+            max-height: 320px;
+        }
+    }
+
+    .profile-intro {
+        padding: 30px 25px;
+    }
+
+    .left-column,
+    .right-column {
+        padding: 30px 25px;
+    }
+
+    .interest-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@include respond-to(400px) {
+    .interest-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-intro h1 {
+        font-size: 29px;
+    }
+}
+body {
+    background-color: #e5e5e5;
+}
+
+.cv-page {
+    width: 100%;
+    max-width: 850px;
+    margin: 45px auto;
+    background-color: #ffffff;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.profile-photo,
+.left-column {
+    width: 42%;
+}
+
+.profile-intro,
+.right-column {
+    width: 58%;
+}
+
+.left-column,
+.right-column {
+    padding: 35px 40px;
+}
+
+.cv-section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.education-item,
+.experience-item {
+    font-size: 11px;
+}
+
+@media (max-width: 767px) {
+    .cv-page {
+        margin: 0 auto;
+    }
+
+    .profile-photo,
+    .profile-intro,
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+
+    .left-column,
+    .right-column {
+        padding: 30px 25px;
+    }
+}
+
+
+body {
+    background: #e5e5e5;
+    margin: 0;
+}
+
+.cv-page {
+    width: 746px;
+    max-width: calc(100% - 30px);
+    margin: 45px auto;
+    background: #25242e;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.profile-header {
+    display: flex;
+    flex-wrap: nowrap;
+    min-height: 326px;
+    height: 326px;
+    background: #fff;
+}
+
+.profile-header > .profile-photo {
+    flex: 0 0 42%;
+    width: 42%;
+    height: 326px;
+    min-height: 326px;
+    padding-left: 43px;
+    position: relative;
+}
+
+.profile-photo::before {
+    width: 43px;
+}
+
+.profile-photo img {
+    display: block;
+    width: 100%;
+    height: 326px;
+    min-height: 326px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile-header > .profile-intro {
+    flex: 0 0 58%;
+    width: 58%;
+    padding: 35px 38px;
+    justify-content: center;
+    background: #fff;
+}
+
+.profile-intro h1 {
+    font-size: 38px;
+    margin-bottom: 3px;
+}
+
+.job-label {
+    font-size: 10px;
+    padding: 2px 7px;
+    margin-bottom: 30px;
+}
+
+.profile-section {
+    margin-top: 10px;
+}
+
+.profile-section .section-title {
+    color: #25242e;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.profile-section p {
+    color: #666;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+/* MAIN COLUMNS */
+
+.cv-content {
+    display: flex;
+    flex-wrap: nowrap;
+    min-height: 729px;
+    background: #25242e;
+}
+
+.cv-content > .left-column {
+    flex: 0 0 42%;
+    width: 42%;
+    padding: 54px 42px 0;
+    background: #2c2b35;
+    display: flex;
+    flex-direction: column;
+}
+
+.cv-content > .right-column {
+    flex: 0 0 58%;
+    width: 58%;
+    padding: 54px 40px 40px;
+    background: #25242e;
+}
+
+/* SECTION TITLES */
+
+.section-title {
+    font-size: 13px;
+    letter-spacing: 0.7px;
+    margin-bottom: 25px;
+}
+
+.section-title::after {
+    display: block;
+    content: '';
+    width: 26px;
+    height: 3px;
+    background: #f5c400;
+    margin-top: 13px;
+}
+
+/* EDUCATION */
+
+.education-item {
+    margin-top: 18px;
+}
+
+.education-item h3 {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.education-item p {
+    font-size: 10px;
+    line-height: 1.5;
+    margin-bottom: 2px;
+}
+
+/* EXPERTISE */
+
+.expertise-section {
+    margin-top: 58px;
+}
+
+.skill {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.skill > span {
+    font-size: 13px;
+    color: white;
+}
+
+.skill-track {
+    width: 100%;
+    max-width: 92px;
+    height: 3px;
+    background: #62616b;
+    border-radius: 0;
+}
+
+.skill-track span {
+    background: #f5c400;
+    height: 3px;
+    position: relative;
+}
+
+.skill-track span::after {
+    content: '';
+    position: absolute;
+    right: -2px;
+    top: -2px;
+    width: 2px;
+    height: 7px;
+    background: #f5c400;
+}
+
+/* CONTACTS */
+
+.contact-block {
+    margin-top: auto;
+    padding-bottom: 0;
+    display: grid;
+    grid-template-columns: 49px 1fr;
+    background: transparent;
+}
+
+.contact-icon {
+    min-height: 55px;
+    font-size: 16px;
+}
+
+.contact-icon + div {
+    padding: 7px 12px;
+}
+
+.contact-block h3 {
+    font-size: 9px;
+}
+
+.contact-block p {
+    font-size: 9px;
+}
+
+/* WORK EXPERIENCE */
+
+.experience-item {
+    margin-top: 20px;
+}
+
+.experience-item h3 {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.experience-item p {
+    font-size: 10px;
+    line-height: 1.55;
+    margin-bottom: 8px;
+}
+
+.date-label {
+    font-size: 9px;
+    padding: 3px 8px;
+}
+
+/* REFERENCE */
+
+.right-column .cv-section {
+    margin-bottom: 52px;
+}
+
+.right-column .row h3,
+.right-column .row p {
+    font-size: 10px;
+}
+
+.right-column .row h3 {
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+/* INTERESTS */
+
+.interest-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.interest-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.interest-icon {
+    color: #f5c400;
+    font-size: 25px;
+}
+
+.interest-item > span:last-child {
+    font-size: 10px;
+    color: white;
+}
+
+/* FOOTER */
+
+.cv-footer {
+    display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+    .cv-page {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .profile-header {
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .profile-header > .profile-photo,
+    .profile-header > .profile-intro {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    .profile-header > .profile-photo {
+        height: 260px;
+    }
+
+    .profile-photo img {
+        height: 260px;
+    }
+
+    .cv-content {
+        flex-wrap: wrap;
+    }
+
+    .cv-content > .left-column,
+    .cv-content > .right-column {
+        flex: 0 0 100%;
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+    .contact-block {
+        margin-top: 30px;
+    }
+}
+
+.profile-header > .profile-photo {
+    padding-left: 0;
+}
+
+.profile-photo::before {
+    display: none;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 326px;
+    object-fit: cover;
+}
+
+.skill-track {
+    height: 4px;
+    border-radius: 10px;
+    background: #62616b;
+    overflow: visible;
+}
+
+.skill-track span {
+    height: 4px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.skill-track span::after {
+    content: '';
+    position: absolute;
+    right: -4px;
+    top: -2px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f5c400;
+}
+
+.date-label,
+.job-label {
+    border-radius: 4px;
+}
+
+.date-label {
+    padding: 3px 9px;
+}
+
+.job-label {
+    padding: 3px 9px;
+}
+
+.profile-header > .profile-photo {
+    padding-left: 43px;
+}
+
+.profile-photo::before {
+    display: none !important;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 326px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.skill-track {
+    height: 3px;
+    border-radius: 0;
+    background: #62616b;
+    overflow: visible;
+}
+
+.skill-track span {
+    height: 3px;
+    background: #f5c400;
+    position: relative;
+}
+
+.skill-track span::after {
+    content: '';
+    position: absolute;
+    right: -1px;
+    top: -2px;
+    width: 2px;
+    height: 7px;
+    background: #f5c400;
+}
+
+.job-label,
+.date-label {
+    border-radius: 3px;
+    padding: 3px 8px;
+}
+
+.interest-list {
+    display: grid;
+    grid-template-columns: repeat(4, 55px);
+    justify-content: start;
+    column-gap: 12px;
+    row-gap: 10px;
+    text-align: center;
+}
+
+.interest-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.interest-icon {
+    font-size: 25px;
+}

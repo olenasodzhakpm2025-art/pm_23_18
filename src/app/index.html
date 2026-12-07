@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My CV — Resume</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/index.min.css">
+</head>
+
+<body>
+
+    <div class="cv-page container-fluid p-0">
+
+        @@include('./components/_header.html')
+
+        <main class="cv-content row g-0">
+
+            @@include('./components/_sidebar.html')
+
+            <div class="right-column col-md-7">
+
+                <section class="cv-section">
+
+                    <h2 class="section-title">WORK EXPERIENCE</h2>
+
+                    <article class="experience-item">
+
+                        <h3>Junior Web Designer</h3>
+
+                        <p>
+                            <span class="date-label">Present</span>
+                            <strong>Creative Studio / Remote</strong>
+                        </p>
+
+                        <p>
+                            Creating responsive web layouts, working with
+                            HTML and CSS, and developing interface concepts.
+                        </p>
+
+                    </article>
+
+                    <article class="experience-item">
+
+                        <h3>Graphic Design Student</h3>
+
+                        <p>
+                            <span class="date-label">2023–2025</span>
+                            <strong>Design Projects / Ukraine</strong>
+                        </p>
+
+                        <p>
+                            Designed visual materials and practiced typography,
+                            composition, color theory and digital design.
+                        </p>
+
+                    </article>
+
+                </section>
+
+                <section class="cv-section">
+
+                    <h2 class="section-title">REFERENCE</h2>
+
+                    <div class="row g-3">
+
+                        <div class="col-sm-6">
+                            <h3>Alex Morgan</h3>
+                            <p>Design Mentor</p>
+                            <p>Phone: +000 123 456</p>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <h3>Jordan Taylor</h3>
+                            <p>Project Supervisor</p>
+                            <p>Phone: +000 987 654</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="cv-section interests">
+
+                    <h2 class="section-title">INTERESTS</h2>
+
+                    <div class="interest-list">
+
+                        <div class="interest-item">
+                            <span class="interest-icon">◎</span>
+                            <span>Travel</span>
+                        </div>
+
+                        <div class="interest-item">
+                            <span class="interest-icon">♫</span>
+                            <span>Music</span>
+                        </div>
+
+                        <div class="interest-item">
+                            <span class="interest-icon">✎</span>
+                            <span>Writing</span>
+                        </div>
+
+                        <div class="interest-item">
+                            <span class="interest-icon">♘</span>
+                            <span>Chess</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+        @@include('./components/_footer.html')
+
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

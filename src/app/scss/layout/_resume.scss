@@ -1,0 +1,40 @@
+
+@use '../abstracts/variables' as *;
+
+body {
+    background: #e8e8e8;
+}
+
+.cv-page {
+    width: 100%;
+    max-width: 600px;
+    margin: 35px auto;
+    background: $dark-color;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.cv-content {
+    display: flex;
+    flex-wrap: nowrap;
+    background: $dark-color;
+    color: $light-color;
+}
+
+.cv-footer {
+    padding: 12px;
+    text-align: center;
+    background: $dark-color;
+    color: #aaa;
+    font-size: 9px;
+}
+
+@media (max-width: 767px) {
+    .cv-page {
+        margin: 0 auto;
+    }
+
+    .cv-content {
+        flex-wrap: wrap;
+    }
+}

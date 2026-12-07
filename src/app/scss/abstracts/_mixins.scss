@@ -1,0 +1,22 @@
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin section-line {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 4px;
+    background: #f5c400;
+    margin-top: 14px;
+}
+
+@mixin respond-to($width) {
+    @media (max-width: $width) {
+        @content;
+    }
+}
+ 

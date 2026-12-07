@@ -1,0 +1,24 @@
+
+@use '../abstracts/variables' as *;
+
+.interest-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.interest-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+.interest-icon {
+    color: $accent-color;
+    font-size: 26px;
+}

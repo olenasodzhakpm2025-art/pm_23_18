@@ -1,0 +1,39 @@
+@use '../abstracts/variables' as *;
+
+.right-column {
+    padding: 30px 35px;
+    background: $dark-color;
+    color: $light-color;
+}
+
+.right-column .cv-section {
+    margin-bottom: 30px;
+}
+
+.experience-item {
+    margin-top: 17px;
+
+    h3 {
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 7px;
+        color: $light-color;
+    }
+
+    p {
+        font-size: 9px;
+        color: #d0d0d0;
+        margin-bottom: 7px;
+        line-height: 1.5;
+    }
+}
+
+.date-label {
+    display: inline-block;
+    padding: 2px 7px;
+    margin-right: 7px;
+    background: $accent-color;
+    color: $dark-color;
+    font-size: 9px;
+    font-weight: bold;
+}
