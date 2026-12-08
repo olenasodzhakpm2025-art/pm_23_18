@@ -17,8 +17,7 @@
 
     <div class="cv-page container-fluid p-0">
 
-        
-<header class="profile-header row g-0">
+        <header class="profile-header row g-0">
 
     <div class="profile-photo col-md-5">
         <img src="imgs/image.png" alt="Profile photo">
@@ -26,83 +25,103 @@
 
     <div class="profile-intro col-md-7">
 
-        <h1><strong>Mathew</strong> Smith</h1>
+        <h1 id="personName"></h1>
 
         <span class="job-label">
             Graphic &amp; Web Designer
         </span>
 
-        <section class="profile-section">
-            <h2 class="section-title">PROFILE</h2>
+        <section class="profile-section cv-section">
+            <h2 class="section-title">
+                PROFILE
+                <button class="toggle-btn"
+                        aria-expanded="true"
+                        aria-label="Згорнути Profile">▼</button>
+            </h2>
 
-            <p>
-                Creative and motivated designer with an interest
-                in web development, visual communication and
-                modern digital technologies. I enjoy learning
-                new skills and creating clear, user-friendly designs.
-            </p>
+            <div class="section-content">
+                <p>
+                    Creative and motivated designer with an interest
+                    in web development, visual communication and
+                    modern digital technologies. I enjoy learning
+                    new skills and creating clear, user-friendly designs.
+                </p>
+            </div>
         </section>
 
     </div>
 
-</header>
-
+</header> 
 
         <main class="cv-content row g-0">
 
             <aside class="left-column col-md-5">
 
     <section class="cv-section">
-        <h2 class="section-title">EDUCATION</h2>
+        <h2 class="section-title">
+            EDUCATION
+            <button class="toggle-btn"
+                    aria-expanded="true"
+                    aria-label="Згорнути Education">▼</button>
+        </h2>
 
-        <article class="education-item">
-            <h3>WEB DEVELOPMENT</h3>
-            <p>Name of Your University</p>
-            <p>2023–2026</p>
-        </article>
+        <div class="section-content">
+            <article class="education-item">
+                <h3>WEB DEVELOPMENT</h3>
+                <p>Name of Your University</p>
+                <p>2023–2026</p>
+            </article>
 
-        <article class="education-item">
-            <h3>GRAPHIC DESIGN</h3>
-            <p>Name of Your College</p>
-            <p>2021–2023</p>
-        </article>
+            <article class="education-item">
+                <h3>GRAPHIC DESIGN</h3>
+                <p>Name of Your College</p>
+                <p>2021–2023</p>
+            </article>
+        </div>
     </section>
 
     <section class="cv-section">
-        <h2 class="section-title">EXPERTISE</h2>
+        <h2 class="section-title">
+            EXPERTISE
+            <button class="toggle-btn"
+                    aria-expanded="true"
+                    aria-label="Згорнути Expertise">▼</button>
+        </h2>
 
-        <div class="skill">
-            <span>Photoshop</span>
-            <div class="skill-track">
-                <span style="width: 85%"></span>
+        <div class="section-content">
+            <div class="skill">
+                <span>Photoshop</span>
+                <div class="skill-track">
+                    <span style="width: 85%"></span>
+                </div>
             </div>
-        </div>
 
-        <div class="skill">
-            <span>Illustrator</span>
-            <div class="skill-track">
-                <span style="width: 75%"></span>
+            <div class="skill">
+                <span>Illustrator</span>
+                <div class="skill-track">
+                    <span style="width: 75%"></span>
+                </div>
             </div>
-        </div>
 
-        <div class="skill">
-            <span>Indesign</span>
-            <div class="skill-track">
-                <span style="width: 90%"></span>
+            <div class="skill">
+                <span>Indesign</span>
+                <div class="skill-track">
+                    <span style="width: 90%"></span>
+                </div>
             </div>
-        </div>
 
-        <div class="skill">
-            <span>Word</span>
-            <div class="skill-track">
-                <span style="width: 65%"></span>
+            <div class="skill">
+                <span>Word</span>
+                <div class="skill-track">
+                    <span style="width: 65%"></span>
+                </div>
             </div>
-        </div>
 
-        <div class="skill">
-            <span>Power point</span>
-            <div class="skill-track">
-                <span style="width: 80%"></span>
+            <div class="skill">
+                <span>Power point</span>
+                <div class="skill-track">
+                    <span style="width: 80%"></span>
+                </div>
             </div>
         </div>
     </section>
@@ -129,8 +148,7 @@
 
     </section>
 
-</aside>
-
+</aside> 
 
             <div class="right-column col-md-7">
 
@@ -138,21 +156,7 @@
 
                     <h2 class="section-title">WORK EXPERIENCE</h2>
 
-                    <article class="experience-item">
-
-                        <h3>Junior Web Designer</h3>
-
-                        <p>
-                            <span class="date-label">Present</span>
-                            <strong>Creative Studio / Remote</strong>
-                        </p>
-
-                        <p>
-                            Creating responsive web layouts, working with
-                            HTML and CSS, and developing interface concepts.
-                        </p>
-
-                    </article>
+                    <div id="experienceList"></div>
 
                     <article class="experience-item">
 

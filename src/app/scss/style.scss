@@ -552,3 +552,21 @@ body {
 .interest-icon {
     font-size: 25px;
 }
+
+.toggle-btn {
+    background: none;
+    border: none;
+    color: #f5c400;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+}
+
+.toggle-btn.rotated {
+    transform: rotate(-90deg);
+}
+
+.section-content.hidden {
+    display: none;
+} 
